@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | CypherX</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="MACBOOK purchase page.html" class="brand">Cypher<span>X</span></a>
+
+            <nav class="catalogue-nav">
+                <a href="MACBOOK purchase page.html">iMac Configurator</a>
+                <span class="catalogue-nav-current">Products</span>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-container catalogue-page">
+
+        <section class="page-heading">
+            <p class="eyebrow">THE CYPHERX COLLECTION</p>
+            <h1>Find your next device.</h1>
+            <p>Explore technology for work, creativity and everyday life.</p>
+        </section>
+
+        <section class="catalogue-controls">
+            <div class="catalogue-search">
+                <span aria-hidden="true">⌕</span>
+                <input
+                    type="search"
+                    id="catalogue-search"
+                    placeholder="Search products..."
+                    aria-label="Search products"
+                >
+            </div>
+
+            <div class="catalogue-sort">
+                <label for="sort-products">Sort by</label>
+                <select id="sort-products">
+                    <option value="featured">Featured</option>
+                    <option value="price-low">Price: Low to high</option>
+                    <option value="price-high">Price: High to low</option>
+                    <option value="name">Name: A to Z</option>
+                </select>
+            </div>
+        </section>
+
+        <nav class="catalogue-categories" aria-label="Product categories">
+            <button class="category-button active" data-category="All">All products</button>
+            <button class="category-button" data-category="Desktops">Desktops</button>
+            <button class="category-button" data-category="Laptops">Laptops</button>
+            <button class="category-button" data-category="Phones">Phones</button>
+            <button class="category-button" data-category="Tablets">Tablets</button>
+            <button class="category-button" data-category="Accessories">Accessories</button>
+        </nav>
+
+        <section class="catalogue-results">
+            <div class="catalogue-results-heading">
+                <h2>Explore our products</h2>
+                <p id="product-count">Loading products...</p>
+            </div>
+
+            <div id="product-grid" class="catalogue-grid"></div>
+
+            <p id="no-products" class="no-products" hidden>
+                No products found. Try another search or category.
+            </p>
+        </section>
+
+        <section class="catalogue-note">
+            <h2>Technology that works for you.</h2>
+            <p>
+                Browse our collection and discover devices and accessories
+                for your everyday needs.
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 CypherX. All rights reserved.</p>
+    </footer>
+
+    <script src="js/catalogue.js"></script>
+</body>
+</html>

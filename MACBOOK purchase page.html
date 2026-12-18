@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CypherX | Customize Your iMac</title>
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    
+<header class="site-header">
+    <div class="header-inner">
+        <a href="catalogue.html" class="brand">Cypher<span>X</span></a>
+
+        <span class="header-label">Product customization</span>
+
+        <a href="cart.html"
+           class="header-cart"
+           aria-label="Shopping cart">
+            <svg
+                class="header-cart-icon"
+                xmlns="http://www.w3.org/2000/svg"
+                width="25"
+                height="25"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+
+            <span id="header-cart-count"
+                  class="header-cart-count"
+                  aria-live="polite"
+                  aria-label="Items in cart"
+                  hidden>0</span>
+        </a>
+    </div>
+</header>
+
+
+    <main class="page-container">
+        <div class="page-heading">
+            <p class="eyebrow">YOUR PRODUCT. YOUR CHOICE.</p>
+            <h1>Build your perfect iMac.</h1>
+            <p>Choose your preferred specifications and review your order below.</p>
+        </div>
+
+        <section class="product-layout">
+            <div class="product-visual">
+                <div class="image-frame">
+                    <img
+    src="images/mac-book-1.jfif"
+    alt="Front view of the iMac"
+    id="imac-image"
+    title="Click to view the back of the iMac"
+>
+                </div>
+
+                <div class="visual-caption">
+                    <span class="status-dot"></span>
+                    <span>Personalize your configuration</span>
+                </div>
+            </div>
+
+            <div class="product-panel">
+                <div class="product-details">
+                    <p class="eyebrow">APPLE IMAC</p>
+                    <h2>Blue 24-inch iMac</h2>
+                    <p class="product-description">
+                        Powered by the Apple M1 chip with an 8-core CPU,
+                        7-core GPU and 16-core Neural Engine.
+                    </p>
+
+                    <div class="specification-list">
+                        <p id="memory-description">8GB unified memory</p>
+                        <p id="storage-description">256GB SSD storage</p>
+                        <p>Two Thunderbolt / USB 4 ports</p>
+                        <p>Magic Mouse &amp; Magic Keyboard</p>
+                    </div>
+                </div>
+
+                <div class="configuration">
+                    <section class="option-section">
+                        <div class="section-heading">
+                            <h3>Memory</h3>
+                            <span>Choose one</span>
+                        </div>
+
+                        <div class="option-grid" id="memory">
+                            
+<button type="button" id="ram-8gb"
+        class="option-button" aria-pressed="true">
+    <span>8GB</span>
+    <small>Included</small>
+</button>
+
+<button type="button" id="ram-16gb"
+        class="option-button" aria-pressed="false">
+    <span>16GB</span>
+    <small>+$180</small>
+</button>
+
+                        </div>
+                    </section>
+
+                    <section class="option-section" id="storage">
+                        <div class="section-heading">
+                            <h3>SSD storage</h3>
+                            <span>Choose one</span>
+                        </div>
+
+                        <div class="option-grid">
+                           
+<button type="button" id="ssd-256gb"
+        class="option-button" aria-pressed="true">
+    <span>256GB</span>
+    <small>Included</small>
+</button>
+
+<button type="button" id="ssd-512gb"
+        class="option-button" aria-pressed="false">
+    <span>512GB</span>
+    <small>+$100</small>
+</button>
+
+<button type="button" id="ssd-1tb"
+        class="option-button" aria-pressed="false">
+    <span>1TB</span>
+    <small>+$180</small>
+</button>
+
+                        </div>
+                    </section>
+
+                    <section class="option-section">
+                        <div class="section-heading">
+                            <h3>Delivery</h3>
+                            <span>Choose one</span>
+                        </div>
+
+                        <div class="delivery-options">
+                            <button type="button" id="regular-delivery"
+                                    class="option-button delivery-button"
+                                    aria-pressed="true">
+                                <span>Standard delivery</span>
+                                <small>Free</small>
+                            </button>
+
+                            <button type="button" id="fast-delivery"
+                                    class="option-button delivery-button"
+                                    aria-pressed="false">
+                                <span>Express delivery</span>
+                                <small>$20</small>
+                            </button>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <section class="order-section">
+            <div class="order-heading">
+                <div>
+                    <p class="eyebrow">YOUR CONFIGURATION</p>
+                    <h2>Order summary</h2>
+                </div>
+                <span class="summary-badge">Live price</span>
+            </div>
+
+            
+<div class="order-card">
+    <div class="summary-product">
+        <div>
+            <h3>Blue 24-inch iMac</h3>
+            <p>Apple M1 chip</p>
+            <p id="summary-specs">8GB memory · 256GB SSD</p>
+        </div>
+        <span class="product-base-price">
+            $<span id="best-price-amount">1,299</span>
+        </span>
+    </div>
+
+    <div class="price-list">
+        <div class="price-row">
+            <span>Base price</span>
+            <span>$<span id="base-summary-amount">1,299</span></span>
+        </div>
+
+        <div class="price-row">
+            <span>Extra memory</span>
+            <span>$<span id="ram-price-amount">0</span></span>
+        </div>
+
+        <div class="price-row">
+            <span>Extra storage</span>
+            <span>$<span id="ssd-price-amount">0</span></span>
+        </div>
+
+        <div class="price-row">
+            <span>Delivery charge</span>
+            <span>$<span id="delivery-price-amount">0</span></span>
+        </div>
+    </div>
+
+    <div class="total-row">
+        <div>
+            <h3>Total price</h3>
+            <p>Including selected options</p>
+        </div>
+        <strong>$<span id="total-price-amount">1,299</span></strong>
+    </div>
+
+    <div class="final-total">
+        <span>Your configuration total</span>
+        <strong>$<span id="final-total-amount">1,299</span></strong>
+    </div>
+</div>
+
+<button type="button"
+        id="back-to-catalogue"
+        class="checkout-button"
+        onclick="window.location.href='catalogue.html'">
+    ← Back to Catalogue
+</button>
+
+           
+
+<div class="checkout-button-container">
+    <button type="button" id="add-to-cart" class="checkout-button">
+        Add to Cart →
+    </button>
+
+    <p id="cart-message" aria-live="polite"></p>
+
+</div>
+
+
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>CypherX &copy; 2026 · Product customization demo</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

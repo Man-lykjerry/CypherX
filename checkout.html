@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | CypherX</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="checkout-page">
+
+    <header class="checkout-header">
+        <span class="checkout-logo">CypherX</span>
+        <span>Checkout</span>
+    </header>
+
+    <main class="checkout-container">
+        <h1>Review your order</h1>
+        <p class="checkout-subtitle">
+            Review your iMac configuration before entering your delivery details.
+        </p>
+
+        <!-- The order breakdown is inserted here by JavaScript -->
+        <section id="checkout-content">
+            <p>Loading your order summary...</p>
+        </section>
+
+        <p id="checkout-error" class="checkout-error" hidden>
+            No order was found. Please return to the configurator and try again.
+        </p>
+
+        <!-- Customer delivery form -->
+        <form id="customer-form" class="customer-form">
+            <h2>Delivery Information</h2>
+            <p>Where should we deliver your order?</p>
+
+            <div class="customer-form-grid">
+                <div class="form-group">
+                    <label for="customer-name">Full Name</label>
+                    <input type="text" id="customer-name"
+                        name="fullName" autocomplete="name"
+                        placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="customer-email">Email Address</label>
+                    <input type="email" id="customer-email"
+                        name="email" autocomplete="email"
+                        placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="customer-phone">Phone Number</label>
+                    <input type="tel" id="customer-phone"
+                        name="phone" autocomplete="tel"
+                        placeholder="Enter your phone number" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="customer-state">State</label>
+                    <input type="text" id="customer-state"
+                        name="state" autocomplete="address-level1"
+                        placeholder="Enter your state" required>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="customer-address">Delivery Address</label>
+                    <textarea id="customer-address" name="address"
+                        autocomplete="street-address" rows="3"
+                        placeholder="House number, street and area"
+                        required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="customer-city">City</label>
+                    <input type="text" id="customer-city"
+                        name="city" autocomplete="address-level2"
+                        placeholder="Enter your city" required>
+                </div>
+            </div>
+
+            <button type="submit" id="confirm-order" class="checkout-button">
+                Confirm Order
+            </button>
+        </form>
+
+       
+<section id="receipt" class="receipt" hidden></section>
+
+<p id="order-message" class="order-message" aria-live="polite"></p>
+
+
+        <div class="checkout-actions">
+            <button type="button" id="back-to-configurator" class="back-button">
+                ← Back to configurator
+            </button>
+        </div>
+    </main>
+
+    <script src="js/checkout.js"></script>
+</body>
+</html>

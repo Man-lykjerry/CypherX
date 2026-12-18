@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CypherX | Shopping Cart</title>
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="cart-page">
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="catalogue.html" class="brand">Cypher<span>X</span></a>
+            <a href="catalogue.html" class="cart-header-link">
+                Continue shopping
+            </a>
+        </div>
+    </header>
+
+    <main class="cart-container">
+        <div class="cart-heading">
+            <p class="eyebrow">YOUR CYPHERX SELECTION</p>
+            <h1>Shopping cart</h1>
+            <p>Review your items before proceeding to checkout.</p>
+        </div>
+
+        <div class="cart-layout">
+            <section class="cart-items-panel">
+                <div class="cart-items-heading">
+                    <h2>Your items</h2>
+                    <button type="button" id="clear-cart" class="cart-text-button">
+                        Clear cart
+                    </button>
+                </div>
+
+                <div id="cart-items"></div>
+
+                <div id="cart-empty" class="cart-empty" hidden>
+                    <div class="cart-empty-icon" aria-hidden="true">🛒</div>
+                    <h2>Your cart is empty</h2>
+                    <p>Explore our catalogue and find something you like.</p>
+                    <a href="catalogue.html" class="cart-primary-link">
+                        Browse products
+                    </a>
+                </div>
+            </section>
+
+            <aside class="cart-summary">
+                <h2>Order summary</h2>
+
+                <div class="cart-summary-row">
+                    <span>Items</span>
+                    <span id="cart-item-count">0</span>
+                </div>
+
+<div class="cart-promo-section">
+    <label for="cart-promo-code">Promo code</label>
+
+    <div class="cart-promo-controls">
+        <input
+            type="text"
+            id="cart-promo-code"
+            placeholder="Enter promo code"
+            autocomplete="off"
+        >
+
+        <button type="button" id="apply-cart-promo">
+            Apply
+        </button>
+    </div>
+
+    <p id="cart-promo-message" role="status" aria-live="polite"></p>
+</div>
+
+                <div class="cart-summary-row">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal">$0.00</span>
+                </div>
+
+                <div class="cart-summary-row cart-discount-row">
+                    <span>Discounts</span>
+                    <span id="cart-discount">−$0.00</span>
+                </div>
+
+                <div class="cart-summary-total">
+                    <span>Total</span>
+                    <strong id="cart-total">$0.00</strong>
+                </div>
+
+                <button
+                    type="button"
+                    id="cart-checkout"
+                    class="checkout-button"
+                    disabled
+                >
+                    Proceed to Checkout →
+                </button>
+
+                <p class="cart-checkout-note">
+                    Your final order details will be confirmed at checkout.
+                </p>
+
+                <a href="catalogue.html" class="cart-continue-link">
+                    ← Continue shopping
+                </a>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>CypherX &copy; 2026 · Product customization demo</p>
+    </footer>
+
+    <script src="js/cart.js"></script>
+</body>
+</html>
